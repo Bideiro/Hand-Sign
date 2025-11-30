@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "925951951456",
+    "project_id": "hci-proj-96af3",
+    "storage_bucket": "hci-proj-96af3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:925951951456:android:7d37251f811517d330b905",
+        "android_client_info": {
+          "package_name": "com.example.hci_proj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7m9GUskWy1qUj5ISGHtUH1-GLRc56u_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
